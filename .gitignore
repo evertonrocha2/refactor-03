@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
